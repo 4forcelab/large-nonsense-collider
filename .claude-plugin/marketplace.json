@@ -1,0 +1,15 @@
+{
+  "name": "4forcelab",
+  "description": "Useless things from 4Force Lab, made with too much care.",
+  "owner": {
+    "name": "4Force Lab",
+    "url": "https://www.4force.com.tw"
+  },
+  "plugins": [
+    {
+      "name": "large-nonsense-collider",
+      "source": "./",
+      "description": "One line of nonsense above your prompt while Claude works."
+    }
+  ]
+}

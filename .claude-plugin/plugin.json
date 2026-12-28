@@ -1,0 +1,56 @@
+{
+  "name": "large-nonsense-collider",
+  "displayName": "Large Nonsense Collider",
+  "version": "0.1.0",
+  "description": "While Claude works, smashes an unrelated old note into whatever you are doing and shows one line of nonsense above the prompt. 大型廢話對撞機。",
+  "author": { "name": "4Force Lab", "url": "https://www.4force.com.tw" },
+  "license": "MIT",
+  "keywords": ["fun", "ideas", "mod", "serendipity"],
+  "engines": { "claude-code": ">=2.1.323" },
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language / 語言",
+      "description": "auto follows the language you type in. auto 會跟著你打的語言走。",
+      "options": ["auto", "en", "zh-TW"],
+      "default": "auto"
+    },
+    "silence": {
+      "type": "number",
+      "title": "Silence % / 沉默機率",
+      "description": "How often it says nothing at all. Silence costs nothing. 沉默的時候不呼叫模型。",
+      "default": 55,
+      "min": 0,
+      "max": 100
+    },
+    "gap_minutes": {
+      "type": "number",
+      "title": "Minutes between collisions / 兩次對撞至少隔幾分鐘",
+      "description": "Shortest wait between two lines, across all your sessions.",
+      "default": 6,
+      "min": 0,
+      "max": 1440
+    },
+    "daily_limit": {
+      "type": "number",
+      "title": "Model calls per 24 hours / 每 24 小時最多幾次",
+      "description": "Hard cap on model calls, including the ones you ask for.",
+      "default": 40,
+      "min": 0,
+      "max": 500
+    },
+    "model": {
+      "type": "string",
+      "title": "Model / 模型",
+      "description": "Runs at low effort. A smaller model is cheaper and noticeably less funny.",
+      "options": ["opus", "sonnet", "haiku"],
+      "default": "opus"
+    },
+    "notes_file": {
+      "type": "string",
+      "title": "Your own notes / 你自己的紙條檔",
+      "description": "Absolute path to a text file, one note per line. Empty uses the built-in notes. 絕對路徑，一行一張。",
+      "default": ""
+    }
+  }
+}
