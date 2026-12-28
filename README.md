@@ -1,12 +1,14 @@
 # Large Nonsense Collider
 
-![A note about betting on jade and a sales report have just collided. Words fly toward a wormhole.](docs/collision-en.jpg)
+![A note about betting on jade and a sales report collide. Words fly into a wormhole and land as one grey line above the prompt.](docs/demo-en.webp)
 
 **English** · [繁體中文](README.zh-TW.md)
 
 > Safety notice: we have assessed the risk of this facility producing a black hole and found it very low. The risk of it producing nonsense is very high.
 
 You send Claude a prompt. Claude starts working. You wait.
+
+![An old note meets your work. Words go everywhere, mostly junk. One grey line is left. Take it or leave it.](docs/how-en.jpg)
 
 While you wait, this mod sometimes takes an old note about something completely unrelated, smashes it into whatever you are working on, and shows the debris as one grey line above your prompt:
 
