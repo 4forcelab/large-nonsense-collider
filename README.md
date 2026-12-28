@@ -2,6 +2,8 @@
 
 ![A note about betting on jade and a sales report collide. Words fly into a wormhole and land as one grey line above the prompt.](docs/demo-en.webp)
 
+▶ [Watch the full 37 seconds, with sound](https://youtu.be/h3O-KidVtR0). Half of the joke is the machine going quiet.
+
 **English** · [繁體中文](README.zh-TW.md)
 
 > Safety notice: we have assessed the risk of this facility producing a black hole and found it very low. The risk of it producing nonsense is very high.
